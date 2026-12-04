@@ -7,11 +7,9 @@
 
 
 # Site Settings
-title                    : Alexander Taylor
-name                     : Alexander Taylor
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-description              : description: Mechanical and Electrical & Computer Engineering student at Cornell, building at the intersection of hardware, software and flight.
+title: "Alex Taylor"
+name: "Alex Taylor"
+description: "Mechanical and Electrical & Computer Engineering student at Cornell, building at the intersection of hardware, software and flight."
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
